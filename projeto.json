@@ -1,0 +1,12 @@
+{
+  "nome": "Despensa em Dia",
+  "linguagem": "PowerShell",
+  "descricao": "Registro local de despensa com validade e quantidades.",
+  "execucao": "pwsh -NoProfile -File app.ps1 -Acao listar",
+  "teste": [
+    "pwsh",
+    "-NoProfile",
+    "-File",
+    "teste.ps1"
+  ]
+}
